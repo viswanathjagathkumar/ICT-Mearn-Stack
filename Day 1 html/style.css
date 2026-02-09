@@ -1,0 +1,14 @@
+h4{
+    color: cadetblue;
+}
+#h3{
+    color: blue;
+}
+.box{
+    border: 2px solid rebeccapurple;
+    margin: 1% 30% 1% 30%;
+    padding: 0% 0% 0% 2%;
+    border-radius: 10px;
+    background-color: lightblue;
+    box-shadow: 10px 10px lightgray ;
+}
